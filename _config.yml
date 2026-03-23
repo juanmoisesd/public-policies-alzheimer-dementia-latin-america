@@ -1,0 +1,20 @@
+title: "Public Policies on Alzheimer's & Dementia in Latin America"
+description: "Systematic review of public policies, national strategies, plans and legislation addressing Alzheimer's disease and dementia in Latin America (2000-2024)."
+url: "https://juanmoisesd.github.io"
+baseurl: "/public-policies-alzheimer-dementia-latin-america"
+
+author:
+  name: "Juan Moisés de la Serna Tuya"
+  orcid: "0000-0002-8401-8018"
+  institution: "Universidad Internacional de Valencia (VIU)"
+  osf: "https://osf.io/7qd29/"
+
+theme: minima
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+osf_project: "https://osf.io/g4hev/"
+license: "CC BY 4.0"
