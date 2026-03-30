@@ -1,0 +1,35 @@
+{
+  "title": "Public Policies Alzheimer Dementia Latin America",
+  "description": "Open research dataset: Public Policies Alzheimer Dementia Latin America. By Juan Moisés de la Serna Tuya (UNIR).",
+  "creators": [
+    {
+      "name": "de la Serna Tuya, Juan Moisés",
+      "affiliation": "Universidad Internacional de La Rioja (UNIR)",
+      "orcid": "0000-0002-8401-8018"
+    }
+  ],
+  "keywords": [
+    "alzheimer",
+    "dementia",
+    "latin america",
+    "open data",
+    "research",
+    "dataset"
+  ],
+  "language": "eng",
+  "access_right": "open",
+  "license": "cc-zero",
+  "upload_type": "dataset",
+  "communities": [
+    {
+      "identifier": "zenodo"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isIdenticalTo",
+      "identifier": "https://github.com/juanmoisesd/public-policies-alzheimer-dementia-latin-america",
+      "scheme": "url"
+    }
+  ]
+}
